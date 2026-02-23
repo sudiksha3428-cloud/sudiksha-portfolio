@@ -1,0 +1,128 @@
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Body Styling */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(rgba(255, 223, 0, 0.8), rgba(255, 215, 0, 0.8)),
+                url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6');
+    background-size: cover;
+    background-attachment: fixed;
+    color: #333;
+}
+
+/* Navigation Bar */
+nav {
+    position: fixed;
+    width: 100%;
+    background: #b8860b;
+    padding: 10px 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: #fffacd;
+}
+
+/* Slide Sections */
+.slide {
+    height: 100vh;
+    padding-top: 100px;
+    text-align: center;
+    border-bottom: 5px solid #daa520;
+    backdrop-filter: blur(5px);
+}
+
+/* Headings */
+h1 {
+    font-size: 80px;
+    font-style: italic;
+    color: #8b7500;
+    text-shadow: 2px 2px 5px white;
+}
+
+h2 {
+    font-size: 60px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 40px;
+    font-style: italic;
+    width: 70%;
+    margin: auto;
+}
+
+/* Skills */
+#skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+#skills li {
+    font-size: 22px;
+    margin: 15px;
+    background: #fffacd;
+    padding: 10px;
+    display: inline-block;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px gray;
+}
+
+/* Certificates */
+.certificate-box {
+    margin: 20px;
+}
+
+.certificate-box img {
+    width: 300px;
+    height: auto;
+    border: 5px solid #b8860b;
+    border-radius: 15px;
+    box-shadow: 3px 3px 15px gray;
+}
+
+/* Button */
+.btn {
+    background: #b8860b;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background: #8b7500;
+}
+.highlight {
+    color: #b8860b;
+    background: #fffacd;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
